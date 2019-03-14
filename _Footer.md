@@ -1,1 +1,0 @@
-![Footer](https://imgur.com/einx7tn.jpg)

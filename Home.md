@@ -1,17 +1,23 @@
- 
-[![IAGL](https://i.imgur.com/rHgDFw1.gif)](https://www.youtube.com/watch?v=jUIbVqd_iTE)
+<meta name="robots" content="noindex, nofollow">
+
+<p align="center">
+  <img style="max-width:50vw" src="https://repository-images.githubusercontent.com/129450529/0dcca600-7a9a-11eb-8892-f50d5ccd601c" alt="IAGL"/>
 </p>
 
-## What is Internet Archive Game Launcher (IAGL)
 
-IAGL is a [Kodi](http://kodi.tv) addon.  It will launch Games hosted on the [Internet Archive](https://archive.org) using [Kodi](http://kodi.wiki/view/Kodi_Game), or an [external emulator](http://www.libretro.com) of your choice.
-<br><br>
-IAGL is **FREE**, as in beer.  As in no money.  As in gratis.
-<br><br>
-## Wiki Table of Contents
+Internet Archive Game Launcher
+==========================
 
-### 0. [Installation](https://github.com/zach-morris/plugin.program.iagl/wiki/0.--Installation)
-### 1. [Setup](https://github.com/zach-morris/plugin.program.iagl/wiki/1.--Setup)
+The Internet Archive Game Launcher (IAGL - /eye/gull/) will launch games from the internet using [Kodi](http://kodi.tv)
+
+IAGL is *FREE*, as in beer. As in no money. As in gratis.
+
+
+Table of Contents
+-------------
+
+### 0. [Installation](0.--Installation.md)
+### 1. [Setup](1.--Setup.md)
 ### 2. [Addon Settings](https://github.com/zach-morris/plugin.program.iagl/wiki/2.--Addon-Settings)
 ### 3. [Create your own lists](https://github.com/zach-morris/plugin.program.iagl/wiki/3.--Create-your-own-lists)
 ### 4. [Platform Compatibility](https://github.com/zach-morris/plugin.program.iagl/wiki/4.--Compatibility)
